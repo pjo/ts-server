@@ -5,7 +5,7 @@ const port = 3000;
 
 // Basic route
 app.get("/", (req: Request, res: Response) => {
-  const msg = `Hello from server + Express + TypeScript 🚀 ${Date.now()}`;
+  const msg = `Hello from server + Express + TypeScript 🚀 ${Date.now()} stuff`;
   res.send(msg);
 });
 
